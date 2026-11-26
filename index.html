@@ -1,1 +1,316 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para o amor da minha vida ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #fff5f3;
+  color: #713344;
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 20px;
+  background: linear-gradient(145deg, #fff5f3, #fce0e3, #fff0e9);
+}
+
+.small {
+  letter-spacing: 4px;
+  font-size: 11px;
+  color: #a65b6b;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(55px, 10vw, 85px);
+  font-weight: normal;
+  color: #a52d4c;
+  margin: 20px 0;
+}
+
+.hero p {
+  max-width: 440px;
+  line-height: 1.9;
+  font-size: 14px;
+}
+
+.heart {
+  font-size: 48px;
+  animation: pulse 1.5s infinite;
+  margin: 15px;
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.2); }
+}
+
+button {
+  border: none;
+  background: #a52d4c;
+  color: white;
+  padding: 15px 27px;
+  border-radius: 30px;
+  font-size: 13px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: .3s;
+}
+
+button:hover {
+  background: #7e2039;
+  transform: translateY(-3px);
+}
+
+section {
+  padding: 75px 22px;
+}
+
+.section-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 48px;
+  color: #a52d4c;
+  font-weight: normal;
+}
+
+.card {
+  max-width: 560px;
+  margin: 25px auto;
+  background: #fff;
+  padding: 35px 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 35px #a52d4c12;
+  line-height: 2;
+  font-size: 14px;
+}
+
+#letter {
+  display: none;
+  animation: appear .8s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.gallery {
+  background: #fce8e8;
+}
+
+.photo {
+  width: 100%;
+  max-width: 300px;
+  min-height: 180px;
+  margin: 12px auto;
+  border: 2px dashed #d69aa5;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: #a65b6b;
+  font-size: 13px;
+}
+
+.final {
+  background: linear-gradient(145deg, #fff0e9, #f7d5dd);
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#surprise {
+  display: none;
+  font-family: 'Great Vibes', cursive;
+  font-size: 48px;
+  color: #a52d4c;
+  margin-top: 25px;
+}
+
+footer {
+  padding: 25px;
+  font-size: 11px;
+  color: #a65b6b;
+}
+
+.floating {
+  position: fixed;
+  bottom: -30px;
+  animation: floatUp 7s linear forwards;
+  pointer-events: none;
+  z-index: 5;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(30deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="small">Uma surpresa feita com amor</div>
+  <div class="heart">❤️</div>
+  <h1>Para o meu amor</h1>
+  <p>
+    Algumas pessoas chegam em nossas vidas
+    e transformam tudo. Você é a minha pessoa especial.
+    Preparei uma pequena surpresa para você...
+  </p>
+  <button onclick="document.getElementById('carta').scrollIntoView({behavior:'smooth'})">
+    Tenho uma surpresa para você ❤️
+  </button>
+</div>
+
+<section id="carta">
+  <div class="section-title">Uma cartinha para você</div>
+  <p>Porque existem coisas que merecem ser ditas...</p>
+
+  <button onclick="abrirCarta()">Abrir minha carta 💌</button>
+
+  <div class="card" id="letter">
+    Meu amor,
+
+    <br><br>
+
+    Às vezes fico pensando em como a vida é bonita
+    por ter colocado você no meu caminho.
+
+    <br><br>
+
+    Não precisamos de momentos perfeitos,
+    de grandes presentes ou de uma vida de filme.
+    Para mim, a felicidade está nas pequenas coisas:
+    nas nossas conversas, nas risadas, nas brincadeiras
+    e até nos dias difíceis que enfrentamos juntos.
+
+    <br><br>
+
+    Quero continuar construindo nossa história,
+    realizando nossos sonhos e vivendo tantas coisas
+    que ainda estão esperando por nós.
+
+    <br><br>
+
+    Obrigada por ser meu companheiro,
+    meu amor e minha escolha todos os dias.
+
+    <br><br>
+
+    Eu escolheria você novamente. Sempre.
+
+    <br><br>
+
+    <strong>Com todo o amor do mundo, sua esposa. ❤️</strong>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="section-title">Nossa história</div>
+  <p>Os momentos mais especiais ainda estão por vir.</p>
+
+  <div class="photo">
+    📸 Aqui vamos colocar nossas fotos juntos!
+  </div>
+  <div class="photo">
+    ❤️ Mais uma lembrança especial nossa!
+  </div>
+  <div class="photo">
+    🌷 E muitas outras que ainda vamos viver...
+  </div>
+</section>
+
+<section>
+  <div class="section-title">Se eu pudesse escolher...</div>
+  <div class="card">
+    Se pudesse voltar no tempo e escolher novamente
+    todos os caminhos que me trouxeram até aqui,
+    escolheria exatamente os mesmos.
+
+    <br><br>
+
+    Porque eles me levaram até você.
+  </div>
+</section>
+
+<section class="final">
+  <div class="small">E agora, a última surpresa...</div>
+  <div class="heart">💗</div>
+  <h1>Eu te amo!</h1>
+  <p>Essa é só uma pequena forma de demonstrar o tamanho do meu amor.</p>
+
+  <button onclick="revelar()">Clique aqui, meu amor ❤️</button>
+
+  <div id="surprise">
+    Você é o meu para sempre! 💍
+  </div>
+</section>
+
+<footer>
+  Feito com amor, especialmente para você. ❤️
+</footer>
+
+<script>
+function abrirCarta() {
+  const carta = document.getElementById('letter');
+  carta.style.display = 'block';
+  carta.scrollIntoView({behavior:'smooth', block:'center'});
+}
+
+function revelar() {
+  document.getElementById('surprise').style.display = 'block';
+  chuvaDeCoracoes();
+}
+
+function chuvaDeCoracoes() {
+  for(let i = 0; i < 30; i++) {
+    setTimeout(() => {
+      const h = document.createElement('div');
+      h.className = 'floating';
+      h.innerHTML = ['❤️','💕','💗','🌹'][Math.floor(Math.random()*4)];
+      h.style.left = Math.random()*100 + 'vw';
+      h.style.fontSize = (18+Math.random()*20) + 'px';
+      document.body.appendChild(h);
+      setTimeout(() => h.remove(), 7000);
+    }, i * 120);
+  }
+}
+
+setInterval(() => {
+  const h = document.createElement('div');
+  h.className = 'floating';
+  h.innerHTML = '♥';
+  h.style.left = Math.random()*100 + 'vw';
+  h.style.color = '#d9879b';
+  h.style.fontSize = '18px';
+  document.body.appendChild(h);
+  setTimeout(() => h.remove(), 7000);
+}, 1200);
+</script>
+
+</body>
+</html>
+
